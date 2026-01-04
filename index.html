@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Sharing Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🍲 Recipe Sharing Website</h1>
+    <p>Share your favorite recipes with others</p>
+  </header>
+
+  <main>
+    <section class="add-recipe">
+      <h2>Add a Recipe</h2>
+      <input type="text" id="title" placeholder="Recipe Title">
+      <textarea id="ingredients" placeholder="Ingredients (include commas lovelys)"></textarea>
+      <textarea id="steps" placeholder="Cooking Steps"></textarea>
+      <button onclick="addRecipe()">Add Recipe</button>
+    </section>
+
+    <section class="recipes" id="recipeList">
+      <h2>Recipes</h2>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
